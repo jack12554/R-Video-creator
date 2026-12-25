@@ -1,0 +1,92 @@
+<!doctype html>
+<!-- (c) 2026 Hardest Tech | Free kit, not for sale or redistribution | See LICENSE.md | https://youtube.com/@hardesttechofficial -->
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=1080, height=1920" />
+  <title>World Map + Characters + Cars Starter</title>
+  <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="caption-overlay.css" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body, #root { width: 1080px; height: 1920px; overflow: hidden; position: relative; }
+    #gl-canvas { position: absolute; inset: 0; z-index: 1; }
+  </style>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.15.0/dist/gsap.min.js"></script>
+  <script type="importmap">
+  { "imports": {
+    "three": "https://cdn.jsdelivr.net/npm/three@0.170.0/build/three.module.js",
+    "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.170.0/examples/jsm/"
+  } }
+  </script>
+  <script src="../characters/roblox_engine.js"></script>
+  <script src="../characters/roblox_presets.js"></script>
+</head>
+<body>
+  <div id="root" data-composition-id="main" data-start="0" data-duration="10" data-width="1080" data-height="1920">
+    <canvas id="gl-canvas" width="1080" height="1920"></canvas>
+    <div class="hud"><div id="caption-wrap"><div id="caption-word" class="tier-mid">town</div></div></div>
+  </div>
+
+  <script type="module">
+    import * as THREE from 'three';
+    import { LOCATIONS, loadMap, spawnCharacter, loadCars, drive } from './world-kit.js';
+    window.THREE = THREE;
+
+    const renderer = new THREE.WebGLRenderer({ canvas: document.getElementById('gl-canvas'), antialias: true, preserveDrawingBuffer: true });
+    renderer.setSize(1080, 1920, false);
+    renderer.shadowMap.enabled = true;
+
+    const scene = new THREE.Scene();
+    scene.background = new THREE.Color(0x6ea3de);
+    scene.fog = new THREE.Fog(0x6ea3de, 150, 900);
+    const camera = new THREE.PerspectiveCamera(44, 1080 / 1920, 0.1, 2500);
+
+    const spot = LOCATIONS.village_road;
+    scene.add(new THREE.HemisphereLight(0xd9ecff, 0x66aa44, 1.4));
+    const sun = new THREE.DirectionalLight(0xfff8e6, 2);
+    sun.position.set(spot.x + 20, 40, spot.z + 25);
+    sun.target.position.set(spot.x, 0, spot.z);
+    sun.castShadow = true;
+    sun.shadow.mapSize.set(2048, 2048);
+    Object.assign(sun.shadow.camera, { left: -30, right: 30, top: 30, bottom: -30, far: 150 });
+    scene.add(sun, sun.target);
+
+    const world = await loadMap(scene, '../maps/realistic_world.glb');
+    const hero = spawnCharacter(scene, world, 'Casual_Boy', spot.x - 1, spot.z + 2);
+    const uncle = spawnCharacter(scene, world, 'Desi_Uncle', spot.x + 1, spot.z + 1.5, -0.4);
+    const cars = Object.values(await loadCars(scene, '../cars/'));
+
+    const WORDS = [[0, 'in'], [0.3, 'this'], [0.6, 'town,'], [1.4, 'nobody'], [2, 'walks'], [2.6, 'alone.']];
+    const cap = document.getElementById('caption-word');
+
+    // Everything depends only on t, so renders are deterministic.
+    function renderAt(t) {
+      world.update(t);
+      cap.textContent = WORDS.filter((w) => t >= w[0]).pop()[1];
+
+      hero.pose('Wave', t);
+      hero.setFace(t < 5 ? 'Happy' : 'Surprised');
+      uncle.pose('Idle', t);
+
+      cars.forEach((car, i) => drive(car, world,
+        { x: spot.x - 30 - i * 8, z: spot.z - 2 },
+        { x: spot.x + 30 - i * 8, z: spot.z - 2 }, t / 10));
+
+      const p = Math.min(t / 10, 1);
+      camera.position.set(spot.x + 1.5 - p, 3.2, spot.z + 14 - p * 3);
+      camera.lookAt(spot.x, 1.7, spot.z);
+      renderer.render(scene, camera);
+    }
+
+    const state = { t: 0 };
+    const tl = gsap.timeline({ paused: true });
+    tl.to(state, { t: 10, duration: 10, ease: 'none', onUpdate: () => renderAt(state.t) });
+    window.__timelines = window.__timelines || {};
+    window.__timelines['main'] = tl;
+    window.__renderAt = renderAt;
+    renderAt(0);
+    window.__ready = true;
+  </script>
+</body>
+</html>

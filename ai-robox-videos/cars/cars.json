@@ -1,0 +1,58 @@
+{
+  "cars": [
+    {
+      "name": "apex_sport_gt",
+      "file": "apex_sport_gt.glb",
+      "length": 4.48,
+      "headingOffset": 0
+    },
+    {
+      "name": "audi_r8",
+      "file": "audi_r8.glb",
+      "length": 4.43,
+      "headingOffset": 0
+    },
+    {
+      "name": "cyberpunk_car",
+      "file": "cyberpunk_car.glb",
+      "length": 4.97,
+      "headingOffset": 0
+    },
+    {
+      "name": "lamborghini",
+      "file": "lamborghini.glb",
+      "length": 5.13,
+      "headingOffset": 0
+    },
+    {
+      "name": "mclaren_p1_gtr_2015",
+      "file": "mclaren_p1_gtr_2015.glb",
+      "length": 4.64,
+      "headingOffset": 0
+    },
+    {
+      "name": "mercedes_benz_560_sel",
+      "file": "mercedes_benz_560_sel.glb",
+      "length": 5.16,
+      "headingOffset": 0
+    },
+    {
+      "name": "nissan_gtr_nismo",
+      "file": "nissan_gtr_nismo.glb",
+      "length": 4.69,
+      "headingOffset": 0
+    },
+    {
+      "name": "nissan_gtr_nismo_2022",
+      "file": "nissan_gtr_nismo_2022.glb",
+      "length": 4.69,
+      "headingOffset": 0
+    },
+    {
+      "name": "supra_mk5",
+      "file": "supra_mk5.glb",
+      "length": 4.51,
+      "headingOffset": 0
+    }
+  ]
+}
