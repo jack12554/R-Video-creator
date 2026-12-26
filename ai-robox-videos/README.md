@@ -119,3 +119,8 @@ drive(cars['my_car'], world, { x: -480, z: -2 }, { x: -420, z: -2 }, t / 10);
 ```
 
 See `cars/README.md` for details.
+## Custom 3D Assets (`buildings/` & `props/`)
+
+- `buildings/` (`buildings/buildings.json`): 5 GLB buildings & stalls (`building_lpb03.glb`, `high_school_campus.glb`, `indian_food_vendor.glb`, `luxury_car_showroom.glb`, `temple.glb`). Run `python3 buildings/update_buildings.py` after adding new `.glb` files.
+- `props/` (`props/props.json`): 5 GLB props & street objects (`bicycle_with_basket.glb`, `indian_coins.glb`, `school_chair_table.glb`, `tea_set.glb`, `traffic_signal1.glb`). Run `python3 props/update_props.py` after adding new `.glb` files.
+- `assets_catalog.json`: Master index of `maps/`, `cars/`, `buildings/`, and `props/` with jsDelivr CDN URLs and measured dimensions.

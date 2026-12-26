@@ -1,0 +1,114 @@
+{
+  "buildings": [
+    {
+      "name": "building_lpb03",
+      "file": "building_lpb03.glb",
+      "label": "Low Poly Building 03",
+      "recommendedHeight": 8.0,
+      "headingOffset": 0,
+      "tags": [
+        "building",
+        "city",
+        "low-poly"
+      ],
+      "path": "buildings/building_lpb03.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/buildings/building_lpb03.glb",
+      "sizeMB": 1.54,
+      "meshes": 2,
+      "sourceDimensions": [
+        12.0,
+        12.0,
+        2.32
+      ]
+    },
+    {
+      "name": "high_school_campus",
+      "file": "high_school_campus.glb",
+      "label": "High School Campus",
+      "recommendedHeight": 14.0,
+      "headingOffset": 0,
+      "tags": [
+        "school",
+        "campus",
+        "building",
+        "education"
+      ],
+      "path": "buildings/high_school_campus.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/buildings/high_school_campus.glb",
+      "sizeMB": 15.53,
+      "meshes": 59,
+      "sourceDimensions": [
+        110.0,
+        100.0,
+        18.38
+      ]
+    },
+    {
+      "name": "indian_food_vendor",
+      "file": "indian_food_vendor.glb",
+      "label": "Indian Street Food Stall",
+      "recommendedHeight": 4.2,
+      "headingOffset": 0,
+      "tags": [
+        "indian",
+        "food",
+        "stall",
+        "bazaar",
+        "street"
+      ],
+      "path": "buildings/indian_food_vendor.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/buildings/indian_food_vendor.glb",
+      "sizeMB": 21.12,
+      "meshes": 181,
+      "sourceDimensions": [
+        10.69,
+        24.95,
+        16.88
+      ]
+    },
+    {
+      "name": "luxury_car_showroom",
+      "file": "luxury_car_showroom.glb",
+      "label": "Luxury Car Showroom",
+      "recommendedHeight": 10.0,
+      "headingOffset": 0,
+      "tags": [
+        "showroom",
+        "cars",
+        "luxury",
+        "building"
+      ],
+      "path": "buildings/luxury_car_showroom.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/buildings/luxury_car_showroom.glb",
+      "sizeMB": 13.18,
+      "meshes": 519,
+      "sourceDimensions": [
+        110.0,
+        110.0,
+        11.89
+      ]
+    },
+    {
+      "name": "temple",
+      "file": "temple.glb",
+      "label": "Indian Sandstone Temple",
+      "recommendedHeight": 12.0,
+      "headingOffset": 0,
+      "tags": [
+        "temple",
+        "indian",
+        "sandstone",
+        "landmark"
+      ],
+      "path": "buildings/temple.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/buildings/temple.glb",
+      "sizeMB": 13.82,
+      "meshes": 78,
+      "sourceDimensions": [
+        13.37,
+        16.0,
+        15.58
+      ]
+    }
+  ]
+}

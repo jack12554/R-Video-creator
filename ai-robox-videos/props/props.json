@@ -1,0 +1,117 @@
+{
+  "props": [
+    {
+      "name": "bicycle_with_basket",
+      "file": "bicycle_with_basket.glb",
+      "label": "Bicycle with Basket",
+      "recommendedLength": 1.85,
+      "headingOffset": 0,
+      "tags": [
+        "bicycle",
+        "vehicle",
+        "street",
+        "prop"
+      ],
+      "path": "props/bicycle_with_basket.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/props/bicycle_with_basket.glb",
+      "sizeMB": 4.05,
+      "meshes": 1,
+      "sourceDimensions": [
+        3.63,
+        1.1,
+        2.29
+      ]
+    },
+    {
+      "name": "indian_coins",
+      "file": "indian_coins.glb",
+      "label": "Indian Coins Set (1, 2, 5, 10 Rs)",
+      "recommendedLength": 0.15,
+      "headingOffset": 0,
+      "tags": [
+        "coins",
+        "money",
+        "indian",
+        "prop"
+      ],
+      "path": "props/indian_coins.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/props/indian_coins.glb",
+      "sizeMB": 2.19,
+      "meshes": 4,
+      "sourceDimensions": [
+        1.44,
+        1.2,
+        0.09
+      ]
+    },
+    {
+      "name": "school_chair_table",
+      "file": "school_chair_table.glb",
+      "label": "School Desk and Chair",
+      "recommendedLength": 1.15,
+      "headingOffset": 0,
+      "tags": [
+        "school",
+        "desk",
+        "chair",
+        "classroom",
+        "furniture"
+      ],
+      "path": "props/school_chair_table.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/props/school_chair_table.glb",
+      "sizeMB": 3.39,
+      "meshes": 2,
+      "sourceDimensions": [
+        1.18,
+        1.55,
+        1.22
+      ]
+    },
+    {
+      "name": "tea_set",
+      "file": "tea_set.glb",
+      "label": "Floral Porcelain Tea Set",
+      "recommendedLength": 0.45,
+      "headingOffset": 0,
+      "tags": [
+        "tea",
+        "chai",
+        "porcelain",
+        "kitchen",
+        "prop"
+      ],
+      "path": "props/tea_set.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/props/tea_set.glb",
+      "sizeMB": 2.05,
+      "meshes": 4,
+      "sourceDimensions": [
+        2.41,
+        1.9,
+        2.04
+      ]
+    },
+    {
+      "name": "traffic_signal1",
+      "file": "traffic_signal1.glb",
+      "label": "Traffic Signal and Street Lamp",
+      "recommendedHeight": 7.5,
+      "headingOffset": 0,
+      "tags": [
+        "traffic",
+        "signal",
+        "streetlight",
+        "road",
+        "city"
+      ],
+      "path": "props/traffic_signal1.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/props/traffic_signal1.glb",
+      "sizeMB": 0.15,
+      "meshes": 1,
+      "sourceDimensions": [
+        1.19,
+        7.03,
+        11.63
+      ]
+    }
+  ]
+}
