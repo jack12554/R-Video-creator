@@ -2,13 +2,12 @@
   "repo": "jack12554/R-Video-creator",
   "cdnBase": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos",
   "counts": {
-    "maps": 2,
-    "cars": 9,
+    "maps": 1,
+    "cars": 10,
     "buildings": 5,
     "props": 5
   },
   "manifests": {
-    "maps": "maps/maps.json",
     "cars": "cars/cars.json",
     "buildings": "buildings/buildings.json",
     "props": "props/props.json",
@@ -18,55 +17,8 @@
     {
       "name": "realistic_world",
       "file": "realistic_world.glb",
-      "label": "Realistic World",
       "path": "maps/realistic_world.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/maps/realistic_world.glb",
-      "sizeMB": 8.35,
-      "locationsKey": "LOCATIONS"
-    },
-    {
-      "name": "stylized_mega_city_world",
-      "file": "stylized_mega_city_world.glb",
-      "label": "Stylized Mega City World",
-      "path": "maps/stylized_mega_city_world.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/maps/stylized_mega_city_world.glb",
-      "sizeMB": 27.48,
-      "meshes": 34,
-      "nodes": 914,
-      "materials": 65,
-      "animations": 57,
-      "animationLoopSec": 12.0,
-      "worldSizeMeters": [
-        1850,
-        433,
-        1850
-      ],
-      "playableGridBounds": [
-        -245,
-        245
-      ],
-      "groundY": 0.03,
-      "sidewalkY": 0.21,
-      "locationsKey": "MEGA_CITY_LOCATIONS",
-      "groups": [
-        "01_Terrain_and_Roads",
-        "02_Downtown_Skyscrapers",
-        "03_Landmarks",
-        "04_Suburban_Houses",
-        "05_Trees_and_StreetProps",
-        "06_Vehicles",
-        "07_Mountains_and_Hills",
-        "08_Sky_Clouds_Birds_Airplanes"
-      ],
-      "tags": [
-        "city",
-        "stylized",
-        "mega-city",
-        "skyscrapers",
-        "suburbs",
-        "airport",
-        "animated"
-      ]
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/maps/realistic_world.glb"
     }
   ],
   "buildings": [
@@ -298,76 +250,313 @@
   ],
   "cars": [
     {
-      "name": "apex_sport_gt",
-      "file": "apex_sport_gt.glb",
-      "length": 4.48,
+      "name": "heavy_truck_rigged",
+      "file": "heavy_truck_rigged.glb",
+      "label": "Heavy Truck",
+      "category": "truck",
+      "length": 7.3,
       "headingOffset": 0,
-      "path": "cars/apex_sport_gt.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/apex_sport_gt.glb"
+      "sizeMB": 1.18,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_ML",
+        "Wheel_MR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR"
+      ],
+      "tags": [
+        "truck",
+        "heavy",
+        "rigged",
+        "commercial",
+        "vehicle"
+      ],
+      "path": "cars/heavy_truck_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/heavy_truck_rigged.glb"
     },
     {
-      "name": "audi_r8",
-      "file": "audi_r8.glb",
-      "length": 4.43,
+      "name": "heavy_truck_with_trailer_rigged",
+      "file": "heavy_truck_with_trailer_rigged.glb",
+      "label": "Heavy Truck with Trailer",
+      "category": "truck",
+      "length": 12.67,
       "headingOffset": 0,
-      "path": "cars/audi_r8.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/audi_r8.glb"
+      "sizeMB": 1.79,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_ML",
+        "Wheel_MR",
+        "Wheel_RL",
+        "Wheel_RR",
+        "Trailer_Wheel_FL",
+        "Trailer_Wheel_FR",
+        "Trailer_Wheel_RL",
+        "Trailer_Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Trailer_Door_L",
+        "Trailer_Door_R"
+      ],
+      "tags": [
+        "truck",
+        "trailer",
+        "heavy",
+        "rigged",
+        "highway",
+        "vehicle"
+      ],
+      "path": "cars/heavy_truck_with_trailer_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/heavy_truck_with_trailer_rigged.glb"
     },
     {
-      "name": "cyberpunk_car",
-      "file": "cyberpunk_car.glb",
-      "length": 4.97,
+      "name": "indian_truck_rigged",
+      "file": "indian_truck_rigged.glb",
+      "label": "Indian Highway Truck",
+      "category": "truck",
+      "length": 9.42,
       "headingOffset": 0,
-      "path": "cars/cyberpunk_car.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/cyberpunk_car.glb"
+      "sizeMB": 1.23,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_ML",
+        "Wheel_MR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Tailgate"
+      ],
+      "tags": [
+        "indian",
+        "truck",
+        "desi",
+        "highway",
+        "rigged",
+        "vehicle"
+      ],
+      "path": "cars/indian_truck_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/indian_truck_rigged.glb"
     },
     {
-      "name": "lamborghini",
-      "file": "lamborghini.glb",
-      "length": 5.13,
+      "name": "legender_suv_rigged",
+      "file": "legender_suv_rigged.glb",
+      "label": "Legender SUV",
+      "category": "suv",
+      "length": 4.87,
       "headingOffset": 0,
-      "path": "cars/lamborghini.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/lamborghini.glb"
+      "sizeMB": 0.98,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Tailgate"
+      ],
+      "tags": [
+        "suv",
+        "legender",
+        "indian",
+        "rigged",
+        "car"
+      ],
+      "path": "cars/legender_suv_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/legender_suv_rigged.glb"
     },
     {
-      "name": "mclaren_p1_gtr_2015",
-      "file": "mclaren_p1_gtr_2015.glb",
-      "length": 4.64,
+      "name": "luxury_limo_rigged",
+      "file": "luxury_limo_rigged.glb",
+      "label": "Luxury Limousine",
+      "category": "sedan",
+      "length": 5.49,
       "headingOffset": 0,
-      "path": "cars/mclaren_p1_gtr_2015.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/mclaren_p1_gtr_2015.glb"
+      "sizeMB": 1.06,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Trunk"
+      ],
+      "tags": [
+        "limo",
+        "luxury",
+        "vip",
+        "rigged",
+        "car"
+      ],
+      "path": "cars/luxury_limo_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/luxury_limo_rigged.glb"
     },
     {
-      "name": "mercedes_benz_560_sel",
-      "file": "mercedes_benz_560_sel.glb",
-      "length": 5.16,
+      "name": "m5_sport_sedan_rigged",
+      "file": "m5_sport_sedan_rigged.glb",
+      "label": "M5 Sport Sedan",
+      "category": "sedan",
+      "length": 5.03,
       "headingOffset": 0,
-      "path": "cars/mercedes_benz_560_sel.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/mercedes_benz_560_sel.glb"
+      "sizeMB": 1.04,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Trunk"
+      ],
+      "tags": [
+        "sedan",
+        "sport",
+        "m5",
+        "rigged",
+        "car"
+      ],
+      "path": "cars/m5_sport_sedan_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/m5_sport_sedan_rigged.glb"
     },
     {
-      "name": "nissan_gtr_nismo",
-      "file": "nissan_gtr_nismo.glb",
-      "length": 4.69,
+      "name": "passenger_jet_rigged",
+      "file": "passenger_jet_rigged.glb",
+      "label": "Passenger Jet Airplane",
+      "category": "aircraft",
+      "length": 22.02,
       "headingOffset": 0,
-      "path": "cars/nissan_gtr_nismo.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/nissan_gtr_nismo.glb"
+      "sizeMB": 0.67,
+      "wheels": [
+        "Wheel_Nose",
+        "Wheel_Main_L",
+        "Wheel_Main_R"
+      ],
+      "doors": [
+        "Door_Entry"
+      ],
+      "tags": [
+        "airplane",
+        "jet",
+        "passenger",
+        "airport",
+        "rigged",
+        "aircraft"
+      ],
+      "path": "cars/passenger_jet_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/passenger_jet_rigged.glb"
     },
     {
-      "name": "nissan_gtr_nismo_2022",
-      "file": "nissan_gtr_nismo_2022.glb",
-      "length": 4.69,
+      "name": "supercar_rigged",
+      "file": "supercar_rigged.glb",
+      "label": "Supercar",
+      "category": "supercar",
+      "length": 4.71,
       "headingOffset": 0,
-      "path": "cars/nissan_gtr_nismo_2022.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/nissan_gtr_nismo_2022.glb"
+      "sizeMB": 0.89,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Engine_Hood"
+      ],
+      "tags": [
+        "supercar",
+        "sport",
+        "fast",
+        "rigged",
+        "car"
+      ],
+      "path": "cars/supercar_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/supercar_rigged.glb"
     },
     {
-      "name": "supra_mk5",
-      "file": "supra_mk5.glb",
-      "length": 4.51,
+      "name": "suv_rigged",
+      "file": "suv_rigged.glb",
+      "label": "Luxury SUV",
+      "category": "suv",
+      "length": 4.89,
       "headingOffset": 0,
-      "path": "cars/supra_mk5.glb",
-      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/supra_mk5.glb"
+      "sizeMB": 1.14,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Tailgate"
+      ],
+      "tags": [
+        "suv",
+        "luxury",
+        "rigged",
+        "car"
+      ],
+      "path": "cars/suv_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/suv_rigged.glb"
+    },
+    {
+      "name": "taxi_car_rigged",
+      "file": "taxi_car_rigged.glb",
+      "label": "City Taxi Car",
+      "category": "taxi",
+      "length": 4.81,
+      "headingOffset": 0,
+      "sizeMB": 0.56,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Trunk"
+      ],
+      "tags": [
+        "taxi",
+        "cab",
+        "city",
+        "rigged",
+        "car"
+      ],
+      "path": "cars/taxi_car_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/cars/taxi_car_rigged.glb"
     }
   ]
 }

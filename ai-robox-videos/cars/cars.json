@@ -1,58 +1,293 @@
 {
   "cars": [
     {
-      "name": "apex_sport_gt",
-      "file": "apex_sport_gt.glb",
-      "length": 4.48,
-      "headingOffset": 0
+      "name": "heavy_truck_rigged",
+      "file": "heavy_truck_rigged.glb",
+      "label": "Heavy Truck",
+      "category": "truck",
+      "length": 7.3,
+      "headingOffset": 0,
+      "sizeMB": 1.18,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_ML",
+        "Wheel_MR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR"
+      ],
+      "tags": [
+        "truck",
+        "heavy",
+        "rigged",
+        "commercial",
+        "vehicle"
+      ]
     },
     {
-      "name": "audi_r8",
-      "file": "audi_r8.glb",
-      "length": 4.43,
-      "headingOffset": 0
+      "name": "heavy_truck_with_trailer_rigged",
+      "file": "heavy_truck_with_trailer_rigged.glb",
+      "label": "Heavy Truck with Trailer",
+      "category": "truck",
+      "length": 12.67,
+      "headingOffset": 0,
+      "sizeMB": 1.79,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_ML",
+        "Wheel_MR",
+        "Wheel_RL",
+        "Wheel_RR",
+        "Trailer_Wheel_FL",
+        "Trailer_Wheel_FR",
+        "Trailer_Wheel_RL",
+        "Trailer_Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Trailer_Door_L",
+        "Trailer_Door_R"
+      ],
+      "tags": [
+        "truck",
+        "trailer",
+        "heavy",
+        "rigged",
+        "highway",
+        "vehicle"
+      ]
     },
     {
-      "name": "cyberpunk_car",
-      "file": "cyberpunk_car.glb",
-      "length": 4.97,
-      "headingOffset": 0
+      "name": "indian_truck_rigged",
+      "file": "indian_truck_rigged.glb",
+      "label": "Indian Highway Truck",
+      "category": "truck",
+      "length": 9.42,
+      "headingOffset": 0,
+      "sizeMB": 1.23,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_ML",
+        "Wheel_MR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Tailgate"
+      ],
+      "tags": [
+        "indian",
+        "truck",
+        "desi",
+        "highway",
+        "rigged",
+        "vehicle"
+      ]
     },
     {
-      "name": "lamborghini",
-      "file": "lamborghini.glb",
-      "length": 5.13,
-      "headingOffset": 0
+      "name": "legender_suv_rigged",
+      "file": "legender_suv_rigged.glb",
+      "label": "Legender SUV",
+      "category": "suv",
+      "length": 4.87,
+      "headingOffset": 0,
+      "sizeMB": 0.98,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Tailgate"
+      ],
+      "tags": [
+        "suv",
+        "legender",
+        "indian",
+        "rigged",
+        "car"
+      ]
     },
     {
-      "name": "mclaren_p1_gtr_2015",
-      "file": "mclaren_p1_gtr_2015.glb",
-      "length": 4.64,
-      "headingOffset": 0
+      "name": "luxury_limo_rigged",
+      "file": "luxury_limo_rigged.glb",
+      "label": "Luxury Limousine",
+      "category": "sedan",
+      "length": 5.49,
+      "headingOffset": 0,
+      "sizeMB": 1.06,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Trunk"
+      ],
+      "tags": [
+        "limo",
+        "luxury",
+        "vip",
+        "rigged",
+        "car"
+      ]
     },
     {
-      "name": "mercedes_benz_560_sel",
-      "file": "mercedes_benz_560_sel.glb",
-      "length": 5.16,
-      "headingOffset": 0
+      "name": "m5_sport_sedan_rigged",
+      "file": "m5_sport_sedan_rigged.glb",
+      "label": "M5 Sport Sedan",
+      "category": "sedan",
+      "length": 5.03,
+      "headingOffset": 0,
+      "sizeMB": 1.04,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Trunk"
+      ],
+      "tags": [
+        "sedan",
+        "sport",
+        "m5",
+        "rigged",
+        "car"
+      ]
     },
     {
-      "name": "nissan_gtr_nismo",
-      "file": "nissan_gtr_nismo.glb",
-      "length": 4.69,
-      "headingOffset": 0
+      "name": "passenger_jet_rigged",
+      "file": "passenger_jet_rigged.glb",
+      "label": "Passenger Jet Airplane",
+      "category": "aircraft",
+      "length": 22.02,
+      "headingOffset": 0,
+      "sizeMB": 0.67,
+      "wheels": [
+        "Wheel_Nose",
+        "Wheel_Main_L",
+        "Wheel_Main_R"
+      ],
+      "doors": [
+        "Door_Entry"
+      ],
+      "tags": [
+        "airplane",
+        "jet",
+        "passenger",
+        "airport",
+        "rigged",
+        "aircraft"
+      ]
     },
     {
-      "name": "nissan_gtr_nismo_2022",
-      "file": "nissan_gtr_nismo_2022.glb",
-      "length": 4.69,
-      "headingOffset": 0
+      "name": "supercar_rigged",
+      "file": "supercar_rigged.glb",
+      "label": "Supercar",
+      "category": "supercar",
+      "length": 4.71,
+      "headingOffset": 0,
+      "sizeMB": 0.89,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Engine_Hood"
+      ],
+      "tags": [
+        "supercar",
+        "sport",
+        "fast",
+        "rigged",
+        "car"
+      ]
     },
     {
-      "name": "supra_mk5",
-      "file": "supra_mk5.glb",
-      "length": 4.51,
-      "headingOffset": 0
+      "name": "suv_rigged",
+      "file": "suv_rigged.glb",
+      "label": "Luxury SUV",
+      "category": "suv",
+      "length": 4.89,
+      "headingOffset": 0,
+      "sizeMB": 1.14,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Tailgate"
+      ],
+      "tags": [
+        "suv",
+        "luxury",
+        "rigged",
+        "car"
+      ]
+    },
+    {
+      "name": "taxi_car_rigged",
+      "file": "taxi_car_rigged.glb",
+      "label": "City Taxi Car",
+      "category": "taxi",
+      "length": 4.81,
+      "headingOffset": 0,
+      "sizeMB": 0.56,
+      "wheels": [
+        "Wheel_FL",
+        "Wheel_FR",
+        "Wheel_RL",
+        "Wheel_RR"
+      ],
+      "doors": [
+        "Door_FL",
+        "Door_FR",
+        "Door_RL",
+        "Door_RR",
+        "Trunk"
+      ],
+      "tags": [
+        "taxi",
+        "cab",
+        "city",
+        "rigged",
+        "car"
+      ]
     }
   ]
 }
