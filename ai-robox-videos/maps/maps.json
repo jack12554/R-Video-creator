@@ -1,0 +1,57 @@
+{
+  "maps": [
+    {
+      "name": "realistic_world",
+      "file": "realistic_world.glb",
+      "label": "Realistic World",
+      "path": "maps/realistic_world.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/maps/realistic_world.glb",
+      "sizeMB": 8.35,
+      "locationsKey": "LOCATIONS"
+    },
+    {
+      "name": "stylized_mega_city_world",
+      "file": "stylized_mega_city_world.glb",
+      "label": "Stylized Mega City World",
+      "path": "maps/stylized_mega_city_world.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/maps/stylized_mega_city_world.glb",
+      "sizeMB": 27.48,
+      "meshes": 34,
+      "nodes": 914,
+      "materials": 65,
+      "animations": 57,
+      "animationLoopSec": 12.0,
+      "worldSizeMeters": [
+        1850,
+        433,
+        1850
+      ],
+      "playableGridBounds": [
+        -245,
+        245
+      ],
+      "groundY": 0.03,
+      "sidewalkY": 0.21,
+      "locationsKey": "MEGA_CITY_LOCATIONS",
+      "groups": [
+        "01_Terrain_and_Roads",
+        "02_Downtown_Skyscrapers",
+        "03_Landmarks",
+        "04_Suburban_Houses",
+        "05_Trees_and_StreetProps",
+        "06_Vehicles",
+        "07_Mountains_and_Hills",
+        "08_Sky_Clouds_Birds_Airplanes"
+      ],
+      "tags": [
+        "city",
+        "stylized",
+        "mega-city",
+        "skyscrapers",
+        "suburbs",
+        "airport",
+        "animated"
+      ]
+    }
+  ]
+}

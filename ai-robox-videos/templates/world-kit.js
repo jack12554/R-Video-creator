@@ -26,6 +26,21 @@ export const LOCATIONS = {
   airport:         { x: 288,  z: 0 },
 };
 
+
+// Camera-ready spots (x, z) for maps/stylized_mega_city_world.glb (1,850 m x 1,850 m world, city grid -245..245).
+export const MEGA_CITY_LOCATIONS = {
+  downtown_center: { x: 0,    z: 0 },
+  downtown_north:  { x: 0,    z: -70 },
+  downtown_south:  { x: 0,    z: 70 },
+  city_park:       { x: 0,    z: 88 },
+  suburb_west:     { x: -120, z: 120 },
+  suburb_east:     { x: 120,  z: 120 },
+  suburb_south:    { x: -44,  z: 150 },
+  airport_plane:   { x: 165,  z: -289 },
+  main_road_north: { x: 24,   z: -213 },
+  main_road_west:  { x: -156, z: -33 },
+};
+
 const loader = new GLTFLoader();
 
 export async function loadMap(scene, url) {
@@ -47,7 +62,13 @@ export async function loadMap(scene, url) {
     return hit ? hit.point.y : 0;
   };
 
-  return { map, groundY, update: (t) => mixer.setTime(t) };
+  const hideBuiltInVehicles = () => {
+    map.traverse((o) => {
+      if (o.name === '06_Vehicles' || /^(Car|Bus)_\d+$/.test(o.name)) o.visible = false;
+    });
+  };
+
+  return { map, groundY, hideBuiltInVehicles, update: (t) => mixer.setTime(t) };
 }
 
 export function spawnCharacter(scene, world, name, x, z, rotationY = 0) {

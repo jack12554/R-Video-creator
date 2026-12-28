@@ -26,7 +26,10 @@ ai-robox-videos/
 ├── SCRIPT-TEMPLATES.md    ← "In this town..." story structure
 ├── REEL-ANALYSES.md       ← analysis of reference reels
 ├── maps/
-│   └── realistic_world.glb
+│   ├── realistic_world.glb
+│   ├── stylized_mega_city_world.glb
+│   ├── maps.json
+│   └── update_maps.py
 ├── characters/            ← 70 characters (built from code, not GLB)
 │   ├── roblox_engine.js
 │   ├── roblox_presets.js
@@ -105,6 +108,8 @@ About 2.1 km × 1.3 km, 1 unit = 1 meter. It has a village, city, airport, port,
 - Plane, ship, windmill and ferris wheel animations run through `world.update(t)` (15 s loop).
 - The map already contains `Car_0` … `Car_19`: `world.map.getObjectByName('Car_0')`.
 - When you change scene, move `sun.position` and `sun.target` too, or shadows will not appear.
+- **Second map — `stylized_mega_city_world.glb`** (~1.85 km × 1.85 km, playable city grid `[-245, 245]`, 57 built-in animations including flying airplanes, clouds & birds on a 12 s loop). Use `MEGA_CITY_LOCATIONS` from `world-kit.js` (`downtown_center`, `city_park`, `suburb_west`, `suburb_east`, `airport_plane`, etc.) and call `world.hideBuiltInVehicles()` before placing custom cars from `cars/`.
+- Run `python3 maps/update_maps.py` after adding new `.glb` maps to `maps/`.
 
 ## Cars
 

@@ -12,7 +12,11 @@ html = src.read_text()
 # Only the cars the scene names are embedded, to keep the file small.
 cars = json.loads((root / "cars/cars.json").read_text())["cars"]
 used = [c for c in cars if c["name"] in html]
-assets = {"realistic_world.glb": uri(root / "maps/realistic_world.glb", "model/gltf-binary")}
+map_files = sorted(p.name for p in (root / "maps").glob("*.glb"))
+used_maps = [m for m in map_files if m in html]
+if not used_maps and "realistic_world.glb" in map_files:
+    used_maps = ["realistic_world.glb"]
+assets = {m: uri(root / "maps" / m, "model/gltf-binary") for m in used_maps}
 for c in used:
     assets[c["file"]] = uri(root / "cars" / c["file"], "model/gltf-binary")
 
