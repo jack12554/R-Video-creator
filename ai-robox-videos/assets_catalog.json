@@ -4,8 +4,8 @@
   "counts": {
     "maps": 1,
     "cars": 10,
-    "buildings": 5,
-    "props": 5
+    "buildings": 7,
+    "props": 9
   },
   "manifests": {
     "cars": "cars/cars.json",
@@ -111,6 +111,58 @@
       ]
     },
     {
+      "name": "medical_store_rigged",
+      "file": "medical_store_rigged.glb",
+      "label": "Medical Store (Rigged Doors)",
+      "recommendedHeight": 4.5,
+      "headingOffset": 0,
+      "doors": [
+        "Door_Entrance_L",
+        "Door_Entrance_R"
+      ],
+      "tags": [
+        "medical",
+        "store",
+        "pharmacy",
+        "shop",
+        "rigged",
+        "building"
+      ],
+      "path": "buildings/medical_store_rigged.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/buildings/medical_store_rigged.glb",
+      "sizeMB": 2.36,
+      "meshes": 5,
+      "sourceDimensions": [
+        9.72,
+        4.46,
+        8.52
+      ]
+    },
+    {
+      "name": "modern_3story_house_hq",
+      "file": "modern_3story_house_hq.glb",
+      "label": "Modern 3-Story House HQ",
+      "recommendedHeight": 12.5,
+      "headingOffset": 0,
+      "tags": [
+        "house",
+        "modern",
+        "3-story",
+        "home",
+        "building",
+        "hq"
+      ],
+      "path": "buildings/modern_3story_house_hq.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/buildings/modern_3story_house_hq.glb",
+      "sizeMB": 4.58,
+      "meshes": 700,
+      "sourceDimensions": [
+        24,
+        12.5,
+        19.5
+      ]
+    },
+    {
       "name": "temple",
       "file": "temple.glb",
       "label": "Indian Sandstone Temple",
@@ -154,6 +206,98 @@
         3.63,
         1.1,
         2.29
+      ]
+    },
+    {
+      "name": "blanket02",
+      "file": "blanket02.glb",
+      "label": "Fabric Blanket",
+      "recommendedLength": 1.6,
+      "headingOffset": 0,
+      "tags": [
+        "blanket",
+        "fabric",
+        "bed",
+        "room",
+        "prop"
+      ],
+      "path": "props/blanket02.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/props/blanket02.glb",
+      "sizeMB": 2.09,
+      "meshes": 1,
+      "sourceDimensions": [
+        0.57,
+        1.05,
+        0.23
+      ]
+    },
+    {
+      "name": "cat_scottish_fold",
+      "file": "cat_scottish_fold.glb",
+      "label": "Scottish Fold Cat",
+      "recommendedLength": 0.59,
+      "headingOffset": 0,
+      "tags": [
+        "cat",
+        "animal",
+        "pet",
+        "scottish-fold",
+        "prop"
+      ],
+      "path": "props/cat_scottish_fold.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/props/cat_scottish_fold.glb",
+      "sizeMB": 6.57,
+      "meshes": 1,
+      "sourceDimensions": [
+        0.18,
+        0.34,
+        0.6
+      ]
+    },
+    {
+      "name": "chili_red_cayenne",
+      "file": "chili_red_cayenne.glb",
+      "label": "Red Cayenne Chili",
+      "recommendedLength": 0.17,
+      "headingOffset": 0,
+      "tags": [
+        "chili",
+        "food",
+        "vegetable",
+        "kitchen",
+        "prop"
+      ],
+      "path": "props/chili_red_cayenne.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/props/chili_red_cayenne.glb",
+      "sizeMB": 0.05,
+      "meshes": 1,
+      "sourceDimensions": [
+        0.17,
+        0.03,
+        0.05
+      ]
+    },
+    {
+      "name": "giant_ice_slabs",
+      "file": "giant_ice_slabs.glb",
+      "label": "Giant Ice Slabs",
+      "recommendedLength": 22.45,
+      "headingOffset": 0,
+      "tags": [
+        "ice",
+        "snow",
+        "glacier",
+        "terrain",
+        "prop"
+      ],
+      "path": "props/giant_ice_slabs.glb",
+      "cdnUrl": "https://cdn.jsdelivr.net/gh/jack12554/R-Video-creator@main/ai-robox-videos/props/giant_ice_slabs.glb",
+      "sizeMB": 2.54,
+      "meshes": 1,
+      "sourceDimensions": [
+        22.45,
+        2.06,
+        14.58
       ]
     },
     {
